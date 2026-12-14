@@ -1,0 +1,393 @@
+:root {
+    --color-amarillo: #F2CC00;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Verdana, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+    line-height: 1.6;
+}
+
+/* Clase especial para el botón de JavaScript (Invertir colores) */
+body.modo-oscuro {
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+}
+
+/* =========================================================
+           1. ENCABEZADO Y NAVEGACIÓN (HEADER)
+        ========================================================= */
+header {
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    padding: 15px 20px;
+    border-bottom: 4px solid var(--color-amarillo);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.contenedor-header {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--color-amarillo);
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+nav a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background-color: var(--color-amarillo);
+    color: var(--color-negro);
+}
+
+.btn-tema {
+    background-color: var(--color-amarillo);
+    color: var(--color-negro);
+    border: 2px solid var(--color-blanco);
+    padding: 6px 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.btn-tema:hover {
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* =========================================================
+           2. SECCIÓN PRINCIPAL (HERO / INICIO)
+        ========================================================= */
+.hero {
+    background-color: var(--color-amarillo);
+    color: var(--color-negro);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--color-negro);
+}
+
+.hero-contenido {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.etiqueta-carta {
+    display: inline-block;
+    background-color: var(--color-negro);
+    color: var(--color-amarillo);
+    padding: 5px 14px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.btn-principal {
+    display: inline-block;
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    border: 2px solid var(--color-negro);
+    box-shadow: 4px 4px 0px var(--color-blanco);
+    transition: transform 0.15s;
+}
+
+.btn-principal:hover {
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+    box-shadow: 4px 4px 0px var(--color-negro);
+}
+
+/* =========================================================
+           CONTENEDOR GENERAL DE SECCIONES
+        ========================================================= */
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.titulo-seccion {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-left: 8px solid var(--color-amarillo);
+    padding-left: 12px;
+}
+
+/* =========================================================
+           3. SECCIÓN: ¿POR QUÉ "THE FOOL"?
+        ========================================================= */
+.caja-historia {
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+    border: 3px solid var(--color-negro);
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 6px 6px 0px var(--color-amarillo);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.historia-texto {
+    flex: 1 1 300px;
+}
+
+.historia-texto p {
+    margin-bottom: 12px;
+}
+
+/* Pequeña tarjeta ilustrada estilo carta 0 del tarot */
+.carta-tarot {
+    width: 160px;
+    background-color: var(--color-amarillo);
+    border: 3px solid var(--color-negro);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    margin: 0 auto;
+    box-shadow: 4px 4px 0px var(--color-negro);
+}
+
+.carta-tarot .numero {
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-bottom: 2px solid var(--color-negro);
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+}
+
+.carta-tarot .nombre-carta {
+    font-weight: bold;
+    font-size: 0.95rem;
+    border-top: 2px solid var(--color-negro);
+    padding-top: 6px;
+    margin-top: 10px;
+}
+
+/* =========================================================
+           4. MISIÓN Y VISIÓN (2 COLUMNAS CON GRID)
+        ========================================================= */
+.grid-mision-vision {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta-mv {
+    background-color: var(--color-amarillo);
+    color: var(--color-negro);
+    border: 3px solid var(--color-negro);
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 6px 6px 0px var(--color-negro);
+}
+
+.tarjeta-mv h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid var(--color-negro);
+    padding-bottom: 8px;
+}
+
+/* =========================================================
+           5. NUESTROS SERVICIOS (3 TARJETAS)
+        ========================================================= */
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-servicio {
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+    border: 3px solid var(--color-negro);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 5px 5px 0px var(--color-negro);
+}
+
+.tarjeta-servicio h3 {
+    background-color: var(--color-amarillo);
+    padding: 8px 10px;
+    border: 2px solid var(--color-negro);
+    border-radius: 5px;
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+}
+
+.tarjeta-servicio p {
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.etiqueta-precio {
+    font-weight: bold;
+    font-size: 0.9rem;
+    background-color: var(--color-negro);
+    color: var(--color-amarillo);
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* =========================================================
+           6. FORMULARIO DE CONTACTO
+        ========================================================= */
+.caja-contacto {
+    background-color: var(--color-amarillo);
+    color: var(--color-negro);
+    border: 3px solid var(--color-negro);
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 6px 6px 0px var(--color-negro);
+}
+
+.grupo-form {
+    margin-bottom: 15px;
+}
+
+.grupo-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.grupo-form input,
+.grupo-form select,
+.grupo-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--color-negro);
+    border-radius: 5px;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.btn-enviar {
+    background-color: var(--color-negro);
+    color: var(--color-amarillo);
+    border: 2px solid var(--color-negro);
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-enviar:hover {
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Caja de respuesta generada por JavaScript */
+.mensaje-respuesta {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    border: 2px solid var(--color-negro);
+    border-radius: 6px;
+    font-weight: bold;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* =========================================================
+           7. PIE DE PÁGINA (FOOTER)
+        ========================================================= */
+footer {
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 4px solid var(--color-amarillo);
+    margin-top: 30px;
+}
+
+footer span {
+    color: var(--color-amarillo);
+    font-weight: bold;
+}
+
+/* Ajustes básicos para pantallas pequeñas (celulares) */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .contenedor-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
